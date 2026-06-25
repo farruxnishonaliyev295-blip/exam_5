@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body class="auth-page">
+    <section class="auth-box">
+      <div class="eyebrow">new member</div>
+      <h1>Register</h1>
+      <p class="muted">After registration, activate your account with the email link.</p>
+      <div id="message" class="message hidden"></div>
+      <form id="register-form" class="form-grid">
+        <label>Full name <input name="fullName" required minlength="2"></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Password <input name="password" type="password" required minlength="6"></label>
+        <button type="submit">Create account</button>
+      </form>
+      <p><a href="/pages/login">Back to login</a></p>
+    </section>
+    <script src="/js/api.js"></script>
+    <script src="/js/auth.js"></script>
+    <script>initRegister();</script>
+  </body>
+</html>

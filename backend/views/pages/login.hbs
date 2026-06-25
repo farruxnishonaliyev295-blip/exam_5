@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body class="auth-page">
+    <section class="auth-box">
+      <div class="eyebrow">member access</div>
+      <h1>Log in</h1>
+      <p class="muted">Use an activated account. Admin seed: admin@library.local / admin123.</p>
+      <div id="message" class="message hidden"></div>
+      <form id="login-form" class="form-grid">
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+        <button type="submit">Log in</button>
+      </form>
+      <p><a href="/pages/register">Create member account</a></p>
+      <p><a href="/pages/books">Browse catalog</a></p>
+    </section>
+    <script src="/js/api.js"></script>
+    <script src="/js/auth.js"></script>
+    <script>initLogin();</script>
+  </body>
+</html>
